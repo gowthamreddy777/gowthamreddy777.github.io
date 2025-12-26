@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowtham Reddy | Front-End Developer</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f7f7;
+  color: #2b2b2b;
+}
+
+.wrapper {
+  max-width: 920px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.header h1 {
+  font-size: 34px;
+  margin: 0;
+}
+
+.header p {
+  margin: 0;
+  color: #555;
+}
+.header a {
+  color: #2563eb;
+  text-decoration: none;
+}
+.header a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  margin-top: 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+}
+
+.about {
+  line-height: 1.7;
+  color: #444;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #eef4ff;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.project {
+  margin-bottom: 16px;
+}
+
+.project-title {
+  font-weight: 600;
+}
+
+.project-desc {
+  margin: 4px 0 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+
+.toggle {
+  margin-top: 12px;
+  width: fit-content;
+  font-size: 14px;
+  cursor: pointer;
+  color: #2563eb;
+}
+
+.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark .card {
+  background: #1e293b;
+}
+
+.dark .section-title {
+  border-color: #60a5fa;
+}
+
+.dark .skill {
+  background: rgba(96,165,250,0.15);
+  color: #93c5fd;
+}
+
+.dark .project-desc,
+.dark .about,
+.dark .header p {
+  color: #cbd5f5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="header">
+    <h1>Gowtham Reddy</h1>
+    <p>Front-End Developer (Fresher)</p>
+   <p>
+     Phone: +91 7989801977 · 
+     Email: reddygowtham517@gmail.com · 
+     GitHub: <a href="https://github.com/gowthamreddy777" target="_blank">
+     github.com/gowthamreddy777
+  </a>
+</p>
+
+
+
+    <div class="toggle"  onclick="toggleMode()">Switch theme</div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">About</div>
+    <p class="about">
+      I am a Computer Science graduate interested in front-end development.
+      I enjoy working with HTML, CSS, and JavaScript to build simple, clean,
+      and responsive user interfaces. I have been consistently practicing and
+      improving my skills by building small projects.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Skills</div>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Git & GitHub</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Projects</div>
+
+    <div class="project">
+      <div class="project-title">Responsive Login Page</div>
+      <p class="project-desc">
+         Built a responsive login page using HTML and CSS, and added
+         basic JavaScript validation while learning form handling.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-title">Simple Interactive Web Page</div>
+      <p class="project-desc">
+        Created a small interactive webpage using JavaScript to update
+        content dynamically and improve user experience.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Education</div>
+    <p class="about">
+      B.Tech in Computer Science Engineering (AI & ML)<br>
+      Gitam University (2021 - 2025)
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Certifications</div>
+    <p class="about">
+      Front-End Development (HTML, CSS, JavaScript)<br>
+      Online Course by Cisco.<br>
+      Full Stack Web Design and Development – iStudio (Ongoing)
+
+    </p>
+  </div>
+
+  <div class="footer">
+    © 2025 Gowtham Reddy
+  </div>
+
+</div>
+
+<script>
+function toggleMode() {
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
